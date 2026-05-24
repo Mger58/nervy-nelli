@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Бесплатный вебинар «Когда нервы на пределе» · 2 часа с Нелли Петросян · 27 мая</title>
+<meta name="description" content="Бесплатный 2-часовой Zoom-вебинар Нелли Петросян. Как остановить кортизол, восстановить сон и нервную систему. 27 мая, бесплатно. Регистрация на лендинге.">
+<style>
+:root{
+  --ink:#161716;--muted:#60645f;--soft:#f7f5ef;--paper:#fffdf8;--line:#dedbd0;
+  --sage:#6f806b;--sage-dark:#2f4a3f;--sage-darker:#1d2e26;--sage-soft:#e3ebe4;
+  --clay:#a94f3f;--clay-dark:#7f392f;--clay-soft:#f3e0db;
+  --tg:#2aabee;--honey:#c99a3e;--honey-light:#f3d184;
+  --shadow:0 18px 48px rgba(36,32,25,.12);--shadow-sm:0 8px 24px rgba(36,32,25,.08);--shadow-lg:0 28px 70px rgba(36,32,25,.22);
+  --r-md:14px;--r-lg:24px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif;color:var(--ink);background:var(--soft);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video,audio{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.container{max-width:1180px;margin:0 auto;padding:0 22px}
+
+.topline{background:var(--clay);color:#fff;font-size:14px;position:sticky;top:0;z-index:50}
+.topline .container{min-height:42px;display:flex;align-items:center;justify-content:center;gap:14px;text-align:center;flex-wrap:wrap}
+.topline b{color:#FFE15C;font-weight:760}
+.pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:#FFE15C;animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,225,92,.7)}70%{box-shadow:0 0 0 12px rgba(255,225,92,0)}100%{box-shadow:0 0 0 0 rgba(255,225,92,0)}}
+
+.site-header{position:sticky;top:42px;z-index:40;background:rgba(255,253,248,.92);border-bottom:1px solid rgba(222,219,208,.78);backdrop-filter:blur(14px)}
+.nav{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:760;letter-spacing:-.02em;font-size:16px}
+.brand-mark{width:38px;height:38px;border-radius:50%;background:var(--sage-dark);color:#fff;display:grid;place-items:center;font-weight:760;overflow:hidden}
+.brand-mark img{width:100%;height:100%;object-fit:cover}
+.nav-links{display:flex;gap:22px;color:var(--muted);font-size:14px}
+@media(max-width:880px){.nav-links{display:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border:none;border-radius:999px;font-weight:720;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;text-align:center;font-family:inherit;text-decoration:none}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--clay);color:#fff;box-shadow:0 12px 30px rgba(127,57,47,.25)}
+.btn-primary:hover{background:var(--clay-dark)}
+.btn-secondary{background:#fff;color:var(--sage-dark);border:1px solid var(--line)}
+.btn-honey{background:var(--honey);color:#211800}
+.btn-honey:hover{background:#b88932}
+.btn-wide{width:100%}
+.btn-xl{min-height:58px;padding:0 32px;font-size:17px}
+
+/* HERO — для бесплатника более «энергичный», коралл-золото */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;color:#fff;background:linear-gradient(160deg,var(--clay-dark) 0%,#3d1a14 60%,#000 100%);padding:40px 0}
+.hero-inner{position:relative;z-index:2;width:100%;padding:50px 0 60px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:34px}}
+.kicker{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;color:#ffe8e0;font-size:13px;font-weight:740;text-transform:uppercase;letter-spacing:.16em}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--honey-light)}
+h1{max-width:820px;font-size:clamp(44px,6.8vw,86px);line-height:.96;letter-spacing:-.055em;font-weight:820}
+h1 em{font-style:italic;color:var(--honey-light);font-weight:760}
+.hero .lead{max-width:620px;margin-top:24px;color:#fff6f3;font-size:clamp(17px,1.8vw,21px);line-height:1.5;opacity:.95}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hero-note{max-width:650px;margin-top:38px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:560px){.hero-note{grid-template-columns:1fr}}
+.hero-note div{border-top:1px solid rgba(255,255,255,.24);padding-top:14px;color:#ffe8e0;font-size:13px}
+.hero-note b{display:block;color:#fff;font-size:20px;line-height:1.1;margin-bottom:4px}
+
+.free-tag{display:inline-block;background:var(--honey-light);color:#211800;font-weight:800;font-size:14px;padding:8px 16px;border-radius:999px;margin-top:20px;letter-spacing:.04em}
+
+.avatar-card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:var(--r-lg);padding:26px;color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.avatar-head{display:flex;gap:18px;align-items:center;margin-bottom:20px}
+.avatar-photo{width:80px;height:80px;border-radius:50%;overflow:hidden;flex:none;border:2px solid var(--honey-light);box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.avatar-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.avatar-meta b{display:block;font-size:18px;font-weight:760;color:#fff}
+.avatar-meta span{display:block;font-size:13px;color:var(--honey-light);margin-top:2px}
+.avatar-meta .live{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:#FFE15C;font-weight:740;text-transform:uppercase;letter-spacing:1.5px;margin-top:6px}
+.avatar-meta .live::before{content:"";width:6px;height:6px;border-radius:50%;background:#FFE15C;animation:pulse 1.4s infinite}
+.audio-shell{background:rgba(0,0,0,.32);border-radius:14px;padding:18px;border:1px solid rgba(255,255,255,.08)}
+.audio-shell audio{width:100%;height:38px}
+.waveform{display:flex;align-items:center;justify-content:space-between;gap:3px;height:46px;margin-bottom:14px;padding:0 4px}
+.waveform .bar{flex:1;background:linear-gradient(180deg,var(--honey-light),var(--honey));border-radius:2px;height:30%;transform-origin:bottom;animation:wave 1.4s ease-in-out infinite}
+.waveform .bar:nth-child(2){animation-delay:.1s;height:60%}
+.waveform .bar:nth-child(3){animation-delay:.2s;height:80%}
+.waveform .bar:nth-child(4){animation-delay:.3s;height:50%}
+.waveform .bar:nth-child(5){animation-delay:.15s;height:90%}
+.waveform .bar:nth-child(6){animation-delay:.05s;height:70%}
+.waveform .bar:nth-child(7){animation-delay:.25s;height:40%}
+.waveform .bar:nth-child(8){animation-delay:.35s;height:65%}
+.waveform .bar:nth-child(9){animation-delay:.18s;height:85%}
+.waveform .bar:nth-child(10){animation-delay:.08s;height:55%}
+.waveform .bar:nth-child(11){animation-delay:.22s;height:75%}
+.waveform .bar:nth-child(12){animation-delay:.32s;height:45%}
+.waveform .bar:nth-child(13){animation-delay:.12s;height:88%}
+.waveform .bar:nth-child(14){animation-delay:.28s;height:62%}
+.waveform .bar:nth-child(15){animation-delay:.02s;height:50%}
+.waveform .bar:nth-child(16){animation-delay:.38s;height:78%}
+.waveform .bar:nth-child(17){animation-delay:.14s;height:35%}
+.waveform .bar:nth-child(18){animation-delay:.24s;height:92%}
+.waveform .bar:nth-child(19){animation-delay:.06s;height:48%}
+.waveform .bar:nth-child(20){animation-delay:.34s;height:68%}
+.waveform.paused .bar{animation-play-state:paused;opacity:.35}
+@keyframes wave{0%,100%{transform:scaleY(.4)}50%{transform:scaleY(1)}}
+.avatar-hint{margin-top:14px;text-align:center;color:#cdd2c4;font-size:12px}
+.avatar-hint b{color:var(--honey-light)}
+
+section{padding:90px 0;position:relative}
+.section-kicker{display:block;color:var(--clay);font-weight:740;letter-spacing:.16em;text-transform:uppercase;font-size:12px;margin-bottom:14px}
+h2{font-size:clamp(32px,4.6vw,58px);line-height:1.05;letter-spacing:-.04em;font-weight:780;color:var(--ink);max-width:880px}
+h2 em{font-style:italic;color:var(--sage-dark);font-weight:680}
+.section-sub{margin-top:18px;color:var(--muted);font-size:17px;max-width:680px;line-height:1.55}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.reveal.is-in{opacity:1;transform:translateY(0)}
+.reveal-stagger>*{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
+.reveal-stagger.is-in>*{opacity:1;transform:translateY(0)}
+.reveal-stagger.is-in>*:nth-child(2){transition-delay:.08s}
+.reveal-stagger.is-in>*:nth-child(3){transition-delay:.16s}
+.reveal-stagger.is-in>*:nth-child(4){transition-delay:.24s}
+.reveal-stagger.is-in>*:nth-child(5){transition-delay:.32s}
+.reveal-stagger.is-in>*:nth-child(6){transition-delay:.4s}
+
+/* WHAT YOU'LL LEARN */
+.learn{background:var(--paper)}
+.learn-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:48px}
+@media(max-width:760px){.learn-grid{grid-template-columns:1fr}}
+.learn-card{background:var(--soft);border-radius:var(--r-md);padding:30px 28px;border:1px solid var(--line);position:relative;transition:transform .25s,border-color .25s}
+.learn-card:hover{transform:translateY(-4px);border-color:var(--clay)}
+.learn-card-num{font-family:Georgia,serif;font-size:38px;font-weight:780;color:var(--clay);letter-spacing:-.03em;line-height:1}
+.learn-card h4{font-size:20px;font-weight:780;margin:14px 0 8px;color:var(--ink);letter-spacing:-.02em}
+.learn-card p{color:var(--muted);font-size:15px;line-height:1.55}
+
+/* SYMPTOMS quick */
+.symptoms{background:var(--soft)}
+.symp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
+@media(max-width:760px){.symp-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.symp-grid{grid-template-columns:1fr}}
+.symp-card{background:var(--paper);padding:24px 20px;border-radius:var(--r-md);border:1px solid var(--line);transition:transform .25s,border-color .25s}
+.symp-card:hover{transform:translateY(-4px);border-color:var(--clay)}
+.symp-icon{width:42px;height:42px;border-radius:12px;background:var(--clay-soft);display:grid;place-items:center;font-size:20px;margin-bottom:12px}
+.symp-card h4{font-size:15px;font-weight:760;margin-bottom:6px;color:var(--ink)}
+.symp-card p{font-size:13px;color:var(--muted)}
+
+/* ARCHETYPES — short teaser */
+.archetypes{background:var(--sage-darker);color:#fff;padding:100px 0}
+.archetypes h2{color:#fff}
+.archetypes h2 em{color:var(--honey-light)}
+.archetypes .section-kicker{color:var(--honey-light)}
+.archetypes .section-sub{color:#cdd2c4}
+.arch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
+@media(max-width:880px){.arch-grid{grid-template-columns:1fr}}
+.arch{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-lg);padding:30px 28px;transition:transform .25s,background .25s,border-color .25s}
+.arch:hover{transform:translateY(-6px);background:rgba(255,255,255,.06);border-color:var(--honey-light)}
+.arch-num{font-family:Georgia,serif;font-size:48px;font-weight:780;color:var(--honey-light);line-height:1;margin-bottom:8px}
+.arch h3{font-size:24px;font-weight:780;margin-bottom:10px;color:#fff}
+.arch p{color:#cdd2c4;font-size:14px;line-height:1.55}
+.arch-teaser{margin-top:54px;text-align:center;color:#cdd2c4;font-size:15px;font-style:italic}
+.arch-teaser b{color:var(--honey-light);font-style:normal}
+
+/* CHAIN */
+.chain{background:var(--paper)}
+.chain-track{margin-top:60px;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;position:relative}
+@media(max-width:1000px){.chain-track{grid-template-columns:repeat(3,1fr);gap:20px}}
+@media(max-width:560px){.chain-track{grid-template-columns:repeat(2,1fr)}}
+.chain-node{background:var(--soft);border:1px solid var(--line);border-radius:var(--r-md);padding:24px 16px;text-align:center;position:relative;opacity:0;transform:translateY(15px);transition:opacity .55s,transform .55s}
+.chain-track.is-in .chain-node{opacity:1;transform:translateY(0)}
+.chain-track.is-in .chain-node:nth-child(1){transition-delay:0s}
+.chain-track.is-in .chain-node:nth-child(2){transition-delay:.18s}
+.chain-track.is-in .chain-node:nth-child(3){transition-delay:.36s}
+.chain-track.is-in .chain-node:nth-child(4){transition-delay:.54s}
+.chain-track.is-in .chain-node:nth-child(5){transition-delay:.72s}
+.chain-track.is-in .chain-node:nth-child(6){transition-delay:.9s}
+.chain-icon{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--clay),var(--clay-dark));display:grid;place-items:center;margin:0 auto 12px;color:#fff;font-size:24px}
+.chain-node:nth-child(n+4) .chain-icon{background:linear-gradient(135deg,var(--sage),var(--sage-dark))}
+.chain-node h5{font-size:14px;font-weight:780;margin-bottom:6px}
+.chain-node p{font-size:12px;color:var(--muted);line-height:1.45}
+.chain-node::after{content:"→";position:absolute;right:-12px;top:42px;font-size:22px;color:var(--clay);font-weight:780;display:none}
+@media(min-width:1001px){.chain-node:not(:last-child)::after{display:block}}
+
+/* AUTHOR */
+.author{background:var(--soft)}
+.author-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:54px;align-items:start;margin-top:44px}
+@media(max-width:900px){.author-grid{grid-template-columns:1fr}}
+.author-photo{aspect-ratio:1/1.15;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+.author-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.author-photo .badge{position:absolute;bottom:20px;left:20px;right:20px;background:rgba(255,253,248,.97);color:var(--ink);padding:14px 18px;border-radius:12px;font-size:13px;font-weight:680;display:flex;align-items:center;gap:12px}
+.author-photo .badge::before{content:"🎓";font-size:22px}
+.author-scale{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
+.scale-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-md);padding:20px;text-align:center}
+.scale-num{font-family:Georgia,serif;font-size:34px;font-weight:780;color:var(--sage-dark);line-height:1}
+.scale-num small{font-size:.45em;color:var(--clay);margin-left:3px}
+.scale-label{margin-top:8px;font-size:12px;color:var(--muted)}
+.author p.lead{font-size:17px;color:var(--muted);line-height:1.65;margin-bottom:18px}
+
+/* REELS */
+.reels{background:var(--paper)}
+.reels-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:44px}
+@media(max-width:1000px){.reels-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.reels-grid{grid-template-columns:repeat(2,1fr)}}
+.reel{position:relative;aspect-ratio:9/16;border-radius:var(--r-md);overflow:hidden;cursor:pointer;background:var(--ink);box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s;display:flex;align-items:flex-end}
+.reel:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.reel img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.85))}
+.reel .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;color:var(--clay-dark);font-size:18px;z-index:2}
+.reel .play::before{content:"▶";margin-left:3px}
+.reel .reel-views{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.65);color:var(--honey-light);font-size:11px;font-weight:800;padding:5px 10px;border-radius:999px;z-index:2}
+.reel .reel-cap{padding:12px;position:relative;color:#fff;width:100%;font-size:12px;font-weight:600;min-height:78px;display:flex;align-items:flex-end;z-index:2}
+
+/* REGISTRATION (free) */
+.register{background:linear-gradient(135deg,var(--sage-darker),var(--sage-dark));color:#fff;padding:100px 0;position:relative;overflow:hidden}
+.register::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 400px at 85% 15%,rgba(243,209,132,.18),transparent 60%);pointer-events:none}
+.register h2{color:#fff}
+.register h2 em{color:var(--honey-light)}
+.register .section-kicker{color:var(--honey-light)}
+.register .section-sub{color:#cdd2c4}
+.register-card{max-width:780px;margin:48px auto 0;background:var(--paper);color:var(--ink);border-radius:var(--r-lg);padding:42px 38px;box-shadow:0 40px 100px rgba(0,0,0,.5);position:relative;border:3px solid var(--honey)}
+.register-card::before{content:"27 МАЯ · 19:00 МСК · ZOOM";position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:var(--clay);color:#fff;font-weight:800;font-size:12px;padding:8px 18px;border-radius:999px;letter-spacing:1.5px;white-space:nowrap}
+.register-card h3{font-size:28px;color:var(--ink);text-align:center;font-weight:780;margin-bottom:8px}
+.register-card .sub{text-align:center;color:var(--muted);margin-bottom:26px}
+.register-features{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin:24px 0}
+@media(max-width:560px){.register-features{grid-template-columns:1fr}}
+.register-features li{list-style:none;padding-left:30px;position:relative;font-size:14px;font-weight:500;line-height:1.5}
+.register-features li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--sage) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><polyline points='20 6 9 17 4 12'/></svg>") center/12px no-repeat}
+.price-block{text-align:center;margin:30px 0 24px;padding:28px;background:linear-gradient(180deg,var(--sage-soft),#fff);border-radius:var(--r-md);border:1px dashed var(--sage)}
+.price-free{font-size:64px;font-weight:780;color:var(--sage-dark);letter-spacing:-.03em;font-family:Georgia,serif;line-height:1}
+.price-free small{font-size:.3em;color:var(--clay);font-weight:680;display:block;margin-top:10px;letter-spacing:.05em;text-transform:uppercase}
+.lead-form{display:grid;gap:10px;margin-top:14px}
+.lead-form input{padding:16px 18px;border-radius:12px;border:1px solid var(--line);font-size:15px;background:#fff;color:var(--ink);font-family:inherit}
+.lead-form input:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 3px rgba(111,128,107,.18)}
+.lead-form button{margin-top:6px}
+.lead-form-note{text-align:center;margin-top:14px;color:var(--muted);font-size:12px}
+
+/* WHAT'S AFTER (warming up для платной программы) */
+.after-warmup{background:var(--paper)}
+.warmup-card{margin-top:44px;display:grid;grid-template-columns:1fr 1.1fr;gap:0;border-radius:var(--r-lg);overflow:hidden;background:linear-gradient(135deg,var(--sage-dark),var(--sage-darker));color:#fff;box-shadow:var(--shadow-lg)}
+@media(max-width:900px){.warmup-card{grid-template-columns:1fr}}
+.warmup-img{position:relative;aspect-ratio:4/5;overflow:hidden;background:#000}
+@media(max-width:900px){.warmup-img{aspect-ratio:16/10}}
+.warmup-img img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.warmup-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.45))}
+.warmup-badge{position:absolute;top:22px;left:22px;background:var(--honey);color:#1f1300;font-weight:780;font-size:11px;padding:7px 14px;border-radius:999px;letter-spacing:1.5px;z-index:2}
+.warmup-body{padding:50px 44px;display:flex;flex-direction:column;justify-content:center}
+@media(max-width:600px){.warmup-body{padding:36px 28px}}
+.warmup-kicker{color:var(--honey-light);font-weight:740;letter-spacing:.16em;text-transform:uppercase;font-size:11px;margin-bottom:14px}
+.warmup-title{font-size:clamp(26px,3.3vw,38px);font-weight:780;letter-spacing:-.03em;line-height:1.1;margin-bottom:18px}
+.warmup-title em{font-style:italic;color:var(--honey-light);font-weight:680}
+.warmup-lead{color:#dfe4da;font-size:16px;line-height:1.6;margin-bottom:24px}
+.warmup-features{list-style:none;margin-bottom:24px}
+.warmup-features li{padding:8px 0 8px 28px;position:relative;color:#dfe4da;font-size:14px;line-height:1.5}
+.warmup-features li::before{content:"→";position:absolute;left:0;top:8px;color:var(--honey-light);font-weight:780}
+.warmup-price{display:flex;align-items:baseline;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.warmup-price s{color:rgba(255,255,255,.5);font-size:18px}
+.warmup-price b{color:var(--honey-light);font-size:36px;font-weight:780;letter-spacing:-.02em;font-family:Georgia,serif}
+.warmup-price span{font-size:13px;color:#cdd2c4}
+.warmup-cta{display:inline-flex}
+
+/* FAQ */
+.faq{background:var(--soft)}
+.faq-list{max-width:840px;margin:44px auto 0}
+.faq-item{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-md);margin-bottom:12px;overflow:hidden}
+.faq-item:hover{border-color:var(--sage)}
+.faq-item[open]{border-color:var(--sage-dark);background:var(--soft)}
+.faq-item summary{padding:22px 26px;cursor:pointer;font-weight:740;color:var(--ink);display:flex;justify-content:space-between;align-items:center;list-style:none;font-size:16px;gap:18px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:26px;color:var(--clay);transition:transform .2s;font-weight:300}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-body{padding:0 26px 24px;color:var(--muted);font-size:15px;line-height:1.7}
+
+/* FINAL CTA */
+.final-cta{background:linear-gradient(135deg,var(--clay-dark),var(--clay));color:#fff;text-align:center;padding:100px 0;position:relative;overflow:hidden}
+.final-cta::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 50% 0%,rgba(243,209,132,.22),transparent 60%);pointer-events:none}
+.final-cta h2{color:#fff;margin:0 auto 22px;font-size:clamp(34px,4.4vw,54px);max-width:780px;text-align:center}
+.final-cta h2 em{color:var(--honey-light)}
+.final-cta p{font-size:18px;opacity:.95;max-width:640px;margin:0 auto 32px}
+.final-form{max-width:480px;margin:0 auto;display:grid;gap:10px}
+.final-form input{padding:16px 18px;border-radius:12px;border:none;font-size:15px;background:#fff;color:var(--ink);font-family:inherit}
+.final-cta .small{margin-top:18px;font-size:12px;opacity:.85}
+
+/* COUNTDOWN */
+.countdown{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.cd-box{background:rgba(255,255,255,.08);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 18px;min-width:80px;text-align:center}
+.cd-num{font-family:Georgia,serif;font-size:32px;font-weight:780;color:var(--honey-light);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.cd-lbl{font-size:11px;color:#fff;opacity:.7;margin-top:6px;text-transform:uppercase;letter-spacing:1px}
+@media(max-width:480px){.cd-box{padding:10px 14px;min-width:64px}.cd-num{font-size:24px}}
+
+/* PROGRESS BAR — seats */
+.seats-bar{margin-top:24px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden;height:36px;position:relative;border:1px solid rgba(255,255,255,.14)}
+.seats-fill{height:100%;background:linear-gradient(90deg,var(--honey-light),#e2716a);border-radius:999px;width:0;transition:width 2s cubic-bezier(.2,.7,.2,1);position:relative}
+.seats-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:740;font-size:13px;letter-spacing:.04em;z-index:2;text-shadow:0 1px 2px rgba(0,0,0,.3)}
+
+/* ACTIVITY FEED */
+.activity-feed{position:fixed;left:18px;bottom:18px;z-index:55;max-width:300px;pointer-events:none}
+.activity-toast{background:rgba(20,18,12,.94);backdrop-filter:blur(10px);color:#fff;border-radius:14px;padding:14px 16px 14px 14px;display:flex;gap:12px;align-items:flex-start;box-shadow:0 12px 30px rgba(0,0,0,.4);border:1px solid rgba(243,209,132,.25);opacity:0;transform:translateX(-100%);transition:opacity .5s,transform .5s}
+.activity-toast.is-show{opacity:1;transform:translateX(0);pointer-events:auto}
+.activity-avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--honey),var(--clay));display:grid;place-items:center;color:#fff;font-weight:760;font-size:14px;flex:none}
+.activity-body{font-size:13px;line-height:1.35}
+.activity-body b{font-weight:760}
+.activity-body span{display:block;font-size:11px;color:var(--honey-light);margin-top:3px}
+@media(max-width:540px){.activity-feed{left:10px;right:10px;bottom:80px;max-width:none}}
+
+.sticky-cta{position:fixed;bottom:24px;right:24px;z-index:60;padding:0 22px;min-height:54px;border-radius:999px;background:var(--clay);color:#fff;font-weight:740;font-size:15px;box-shadow:0 16px 40px rgba(127,57,47,.4);opacity:0;transform:translateY(20px) scale(.95);transition:opacity .3s,transform .3s;display:inline-flex;align-items:center;gap:10px;pointer-events:none;border:none;cursor:pointer;font-family:inherit}
+.sticky-cta.is-show{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
+@media(max-width:540px){.sticky-cta{bottom:14px;right:14px;left:14px;justify-content:center}}
+
+footer{background:var(--sage-darker);color:#dfe4da;padding:48px 0;text-align:center}
+footer .container{display:flex;flex-direction:column;gap:14px;align-items:center}
+footer .brand{color:#fff}
+footer p{font-size:13px;opacity:.65;max-width:640px}
+footer a{color:var(--honey-light);font-weight:600}
+
+@media(max-width:768px){
+  section{padding:64px 0}
+  .container{padding:0 18px}
+  .hero{min-height:auto;padding:30px 0}
+  .hero-inner{padding:36px 0 40px}
+  h1{font-size:clamp(38px,9vw,52px)}
+  .avatar-card{padding:20px}
+  .avatar-photo{width:64px;height:64px}
+  h2{font-size:clamp(28px,8vw,38px)}
+  .author-scale{grid-template-columns:1fr;gap:10px}
+  .scale-card{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;text-align:left;padding:16px}
+  .scale-num{font-size:28px;min-width:90px}
+  .warmup-body{padding:30px 22px}
+  .price-free{font-size:48px}
+  .register-card{padding:30px 22px;margin:38px 14px 0}
+  body{padding-bottom:80px}
+  .activity-toast{padding:10px 14px}
+  .countdown{gap:6px}
+  .cd-box{flex:1;min-width:0;padding:10px 6px}
+  .cd-num{font-size:22px}
+  .cd-lbl{font-size:10px}
+  .seats-label{font-size:11px;padding:0 10px;text-align:center}
+}
+@media(max-width:380px){
+  .container{padding:0 14px}
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .nav-cta .btn{padding:0 14px;font-size:13px}
+  .btn-xl{font-size:15px;padding:0 22px;min-height:52px}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{width:100%}
+  .reels-grid{gap:10px}
+  .symp-card{padding:18px 14px}
+  .symp-card h4{font-size:14px}
+  .symp-card p{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<div class="topline">
+  <div class="container">
+    <span class="pulse"></span>
+    <span>Бесплатный вебинар <b>27 мая · 19:00 МСК</b> · 2 часа · Zoom · регистрация открыта</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="brand-mark"><img src="assets/nelli.jpg" alt="Н"></div>
+      <span>Нелли Петросян</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#learn">Что узнаешь</a>
+      <a href="#archetypes">Бей · Беги · Замри</a>
+      <a href="#author">Об эксперте</a>
+      <a href="#register">Регистрация</a>
+    </nav>
+    <a href="#register" class="btn btn-primary" style="min-height:42px;padding:0 20px;font-size:14px">Бесплатно →</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <div class="hero-grid">
+      <div class="hero-copy reveal">
+        <span class="kicker">Вебинар · 27 мая · 19:00 МСК · 2 часа</span>
+        <h1>Когда нервы <em>на пределе</em></h1>
+        <p class="lead">Бесплатный 2-часовой Zoom-эфир Нелли Петросян. Как остановить кортизол, восстановить сон и нервную систему. Три практических шага, которые можно сделать прямо в день вебинара.</p>
+        <span class="free-tag">⚡ 100% бесплатно</span>
+        <div class="countdown" id="cd">
+          <div class="cd-box"><div class="cd-num" id="cd-d">0</div><div class="cd-lbl">дней</div></div>
+          <div class="cd-box"><div class="cd-num" id="cd-h">0</div><div class="cd-lbl">часов</div></div>
+          <div class="cd-box"><div class="cd-num" id="cd-m">0</div><div class="cd-lbl">минут</div></div>
+          <div class="cd-box"><div class="cd-num" id="cd-s">0</div><div class="cd-lbl">секунд</div></div>
+        </div>
+        <div class="seats-bar" title="Места на вебинар"><div class="seats-fill" id="seatsFill"></div><div class="seats-label" id="seatsLabel">Записалось 327 из 500 · осталось 173 места</div></div>
+        <div class="hero-actions">
+          <a href="#register" class="btn btn-primary btn-xl">Зарегистрироваться →</a>
+          <a href="#learn" class="btn btn-secondary">Что узнаешь</a>
+        </div>
+        <div class="hero-note">
+          <div><b>27 мая</b>среда · 19:00 МСК</div>
+          <div><b>2 часа</b>Zoom + Q&A с Нелли</div>
+          <div><b>Запись</b>придёт всем участникам</div>
+        </div>
+      </div>
+      <div class="hero-side reveal">
+        <div class="avatar-card">
+          <div class="avatar-head">
+            <div class="avatar-photo"><img src="assets/nelli.jpg" alt="Нелли"></div>
+            <div class="avatar-meta">
+              <b>Ассистент Нелли</b>
+              <span>Расскажет о вебинаре</span>
+              <span class="live">Голосовое приглашение</span>
+            </div>
+          </div>
+          <div class="audio-shell">
+            <div class="waveform paused" id="waveform">
+              <span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span>
+              <span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span>
+              <span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span>
+              <span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+            <audio id="aud" controls preload="metadata">
+              <source src="assets/voice-vebinar.mp3" type="audio/mpeg">
+            </audio>
+          </div>
+          <p class="avatar-hint">▶ Нажми play — за <b>~35 секунд</b> ассистент расскажет о вебинаре</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU'LL LEARN -->
+<section class="learn" id="learn">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-kicker">2 часа в Zoom · 27 мая · 19:00 МСК</span>
+      <h2>Что Нелли разберёт <em>за 2 часа вебинара</em></h2>
+      <p class="section-sub">Только практика. Каждый блок — то, что ты сможешь применить уже на этой неделе.</p>
+    </div>
+    <div class="learn-grid reveal-stagger">
+      <div class="learn-card">
+        <div class="learn-card-num">01</div>
+        <h4>Как кортизол медленно разрушает тело</h4>
+        <p>Полная цепочка: стресс → желчный → кишечник → кожа → иммунитет. На примере реальных случаев Нелли. Поймёшь, почему лечение «по симптомам» не работает.</p>
+      </div>
+      <div class="learn-card">
+        <div class="learn-card-num">02</div>
+        <h4>Твой режим: Бей · Беги · Замри</h4>
+        <p>Определишь свой тип реакции на стресс. Это меняет ВСЁ — от того, какие травы пить, до того, как восстанавливать сон. У 80% людей определён неправильно.</p>
+      </div>
+      <div class="learn-card">
+        <div class="learn-card-num">03</div>
+        <h4>3 шага, которые можно сделать сегодня</h4>
+        <p>Не «когда-нибудь начну» — а прямо сегодня вечером. Утренний свет, питание надпочечников, дыхание перед сном. Простые протоколы, которые работают.</p>
+      </div>
+      <div class="learn-card">
+        <div class="learn-card-num">04</div>
+        <h4>Q&A — Нелли отвечает на твои вопросы</h4>
+        <p>В конце эфира — открытая сессия вопросов. Задавай о своей ситуации, Нелли разберёт лично. Уходишь с конкретным планом действий.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SYMPTOMS quick -->
+<section class="symptoms">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-kicker">Если узнаёшь себя</span>
+      <h2>6 признаков, что <em>вебинар для тебя</em></h2>
+      <p class="section-sub">Хотя бы 2 пункта — твой кортизол давно нужно остановить.</p>
+    </div>
+    <div class="symp-grid reveal-stagger">
+      <div class="symp-card"><div class="symp-icon">😴</div><h4>Не можешь уснуть до 2 ночи</h4><p>Лежишь, хочешь спать — но сон не идёт.</p></div>
+      <div class="symp-card"><div class="symp-icon">🌅</div><h4>Тревога с утра без причины</h4><p>Открываешь глаза — и сразу накрывает.</p></div>
+      <div class="symp-card"><div class="symp-icon">💢</div><h4>Срываешься на близких</h4><p>Кричишь, плачешь, потом стыдно.</p></div>
+      <div class="symp-card"><div class="symp-icon">🍩</div><h4>Тянет на сладкое вечером</h4><p>Кортизол требует топливо. Воля — мимо.</p></div>
+      <div class="symp-card"><div class="symp-icon">😩</div><h4>Не можешь встать с кровати</h4><p>Утро — пытка. Сил нет ни на что.</p></div>
+      <div class="symp-card"><div class="symp-icon">🥶</div><h4>Паника без причины</h4><p>Сердцебиение, давление, страх «накатило».</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ARCHETYPES (teaser) -->
+<section class="archetypes" id="archetypes">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-kicker">Из вирусного поста Нелли · 12K просмотров</span>
+      <h2>Три реакции на стресс: <em>Бей · Беги · Замри</em></h2>
+      <p class="section-sub">На вебинаре Нелли поможет тебе точно определить свой режим. Это разворачивает всю работу с нервами.</p>
+    </div>
+    <div class="arch-grid reveal-stagger">
+      <div class="arch"><div class="arch-num">01</div><h3>Бей</h3><p>Раздражительность, агрессия, вспышки гнева. Валерьянка подходит — но не всем.</p></div>
+      <div class="arch"><div class="arch-num">02</div><h3>Беги</h3><p>Тревога, паника, не можешь остановиться. Валерьянка — нельзя. Усилит панику.</p></div>
+      <div class="arch"><div class="arch-num">03</div><h3>Замри</h3><p>Апатия, упадок сил, «ничего не хочу». Самый опасный режим — выгорание уже наступило.</p></div>
+    </div>
+    <p class="arch-teaser">⚡ <b>На вебинаре</b> определишь свой режим и поймёшь, какие именно травы / питание / дыхание подходят именно тебе.</p>
+  </div>
+</section>
+
+<!-- CHAIN -->
+<section class="chain">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-kicker">Что разберём на вебинаре</span>
+      <h2>Цепочка кортизола: <em>от мысли до бляшки на коже</em></h2>
+      <p class="section-sub">На вебинаре Нелли пройдёт всю цепочку шаг за шагом — и покажет, где именно её можно разорвать.</p>
+    </div>
+    <div class="chain-track">
+      <div class="chain-node"><div class="chain-icon">⚡</div><h5>Стресс</h5><p>Дедлайн, конфликт</p></div>
+      <div class="chain-node"><div class="chain-icon">🩸</div><h5>Кортизол</h5><p>Выбрасывается</p></div>
+      <div class="chain-node"><div class="chain-icon">💊</div><h5>Желчный</h5><p>Сжимается</p></div>
+      <div class="chain-node"><div class="chain-icon">🫃</div><h5>Кишечник</h5><p>Воспаляется</p></div>
+      <div class="chain-node"><div class="chain-icon">🌡</div><h5>Кровь</h5><p>Токсины</p></div>
+      <div class="chain-node"><div class="chain-icon">🛡</div><h5>Кожа · иммунитет</h5><p>Бляшки, болезни</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTHOR -->
+<section class="author" id="author">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-kicker">Кто ведёт вебинар</span>
+      <h2>Нелли Петросян — <em>17 лет</em> в нутрициологии</h2>
+    </div>
+    <div class="author-grid">
+      <div class="author-photo reveal"><img src="assets/nelli.jpg" alt="Нелли"><div class="badge">Врач-нутрициолог · СПРОСИ У ТЕЛА</div></div>
+      <div class="reveal">
+        <p class="lead">Эксперт по долголетию и психонейроэндокринологии. Веду закрытое сообщество «СПРОСИ У ТЕЛА» — 30 819 человек. Её посты разлетаются по тысячам просмотров и сотням пересылок.</p>
+        <div class="author-scale">
+          <div class="scale-card"><div class="scale-num"><span data-count="17">0</span><small>лет</small></div><div class="scale-label">в нутрициологии</div></div>
+          <div class="scale-card"><div class="scale-num"><span data-count="30819">0</span></div><div class="scale-label">подписчиков канала</div></div>
+          <div class="scale-card"><div class="scale-num"><span data-count="4200">0</span><small>+</small></div><div class="scale-label">учеников за 17 лет</div></div>
+        </div>
+        <p class="lead">Если ты — занятой человек, не хочешь читать книги по физиологии и хочешь сразу понять, что делать со своей нервной системой — приходи на вебинар. Это самое короткое погружение в её метод.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REELS -->
+<section class="reels">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-kicker">Социальное доказательство</span>
+      <h2>Топ-5 рилсов Нелли про <em>кортизол</em></h2>
+      <p class="section-sub">Десятки тысяч просмотров — на одно видео. На вебинаре всё это будет глубже и в системе.</p>
+    </div>
+    <div class="reels-grid reveal-stagger">
+      <a href="https://www.instagram.com/p/DYWtI05Ig8O/" target="_blank" class="reel"><img src="assets/reel-DYWtI05Ig8O.jpg" alt=""><span class="reel-views">▶ 37,3K</span><div class="play"></div><div class="reel-cap">«Моешь голову утром — волосы жирнеют? Это кортизол…»</div></a>
+      <a href="https://www.instagram.com/p/DVX0eH-iHpE/" target="_blank" class="reel"><img src="assets/reel-DVX0eH-iHpE.jpg" alt=""><span class="reel-views">▶ 17,1K</span><div class="play"></div><div class="reel-cap">«Кортизол превращает маму в истеричку»</div></a>
+      <a href="https://www.instagram.com/p/DVS0HFrDCLQ/" target="_blank" class="reel"><img src="assets/reel-DVS0HFrDCLQ.jpg" alt=""><span class="reel-views">▶ 13,6K</span><div class="play"></div><div class="reel-cap">«Избыток кортизола: она кричит, он срывается»</div></a>
+      <a href="https://www.instagram.com/p/DYXPeRTocvq/" target="_blank" class="reel"><img src="assets/reel-DYXPeRTocvq.jpg" alt=""><span class="reel-views">▶ 10,1K</span><div class="play"></div><div class="reel-cap">«Тело рыхлое, цикл сбит — это кортизол»</div></a>
+      <a href="https://www.instagram.com/p/DNkWWK9ICjb/" target="_blank" class="reel"><img src="assets/reel-DNkWWK9ICjb.jpg" alt=""><span class="reel-views">▶ 8,3K</span><div class="play"></div><div class="reel-cap">«Кортизол: скрытый разрушитель организма»</div></a>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTRATION -->
+<section class="register" id="register">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-kicker">Регистрация открыта</span>
+      <h2 style="margin-left:auto;margin-right:auto;text-align:center">Заходи на вебинар — <em>бесплатно</em></h2>
+      <p class="section-sub" style="margin-left:auto;margin-right:auto">27 мая · 19:00 МСК · Zoom · ~2 часа с Q&A · запись остаётся.</p>
+    </div>
+    <div class="register-card reveal">
+      <h3>Вебинар «Когда нервы на пределе»</h3>
+      <p class="sub">2 часа · Zoom · с Нелли Петросян лично</p>
+      <ul class="register-features">
+        <li>Полная цепочка кортизола — как это работает в теле</li>
+        <li>Бей · Беги · Замри — определи свой режим</li>
+        <li>3 шага, которые применишь сегодня вечером</li>
+        <li>Открытый Q&A с Нелли в конце эфира</li>
+        <li>Запись вебинара придёт всем зарегистрированным</li>
+        <li>Бонус: чек-лист «Антикортизол на работе»</li>
+      </ul>
+      <div class="price-block">
+        <div class="price-free">0 ₽<small>БЕСПЛАТНО ДЛЯ ВСЕХ</small></div>
+      </div>
+      <form class="lead-form" onsubmit="event.preventDefault();showThanks(this)">
+        <input type="text" name="name" placeholder="Имя" required>
+        <input type="tel" name="phone" placeholder="Телефон или WhatsApp" required>
+        <input type="email" name="email" placeholder="Email (для ссылки на Zoom)" required>
+        <button type="submit" class="btn btn-primary btn-xl btn-wide">Зарегистрироваться бесплатно →</button>
+      </form>
+      <p class="lead-form-note">Ссылку на Zoom-эфир пришлём за час до старта. Можно подключаться с телефона.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S AFTER (прогрев на платную программу) -->
+<section class="after-warmup">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-kicker">А что после вебинара?</span>
+      <h2>Для тех, кто захочет <em>глубже</em></h2>
+      <p class="section-sub">Вебинар даст понимание и 3 шага. Двухнедельный практикум — полную перестройку нервной системы под твоё тело и режим.</p>
+    </div>
+    <div class="warmup-card reveal">
+      <div class="warmup-img">
+        <span class="warmup-badge">★ Только для участников вебинара</span>
+        <img src="assets/nelli.jpg" alt="Нелли">
+      </div>
+      <div class="warmup-body">
+        <span class="warmup-kicker">Двухнедельный практикум</span>
+        <h3 class="warmup-title">«Когда нервы на пределе» — <em>14 дней практики</em></h3>
+        <p class="warmup-lead">Продолжение для тех, кто после вебинара решит идти глубоко. 4 модуля, ежедневная работа, личные эфиры Нелли в Zoom, закрытый Telegram-чат.</p>
+        <ul class="warmup-features">
+          <li>4 модуля: диагностика · сон · питание · дыхание</li>
+          <li>3 живых Zoom-эфира с Нелли лично</li>
+          <li>Закрытый Telegram-чат + куратор</li>
+          <li>Антикортизольное меню на 14 дней</li>
+          <li>Рабочая тетрадь PDF · аудио-практики</li>
+        </ul>
+        <div class="warmup-price">
+          <s>29 900 ₽</s>
+          <b>5 900 ₽</b>
+          <span>по ранней цене для участников вебинара</span>
+        </div>
+        <a href="/praktikum/" target="_blank" class="btn btn-honey btn-xl warmup-cta">Узнать подробнее о практикуме →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-kicker" style="display:block">Часто спрашивают</span>
+      <h2 style="margin-left:auto;margin-right:auto;text-align:center">Перед тем как <em>записаться</em></h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open><summary>Это правда бесплатно? В чём подвох?</summary><div class="faq-body">Полностью бесплатно. В конце вебинара Нелли расскажет про двухнедельный платный практикум по ранней цене 5 900 ₽ — но без давления. Можешь просто посмотреть вебинар и забрать ценность.</div></details>
+      <details class="faq-item"><summary>Что если не смогу быть онлайн?</summary><div class="faq-body">Запись вебинара придёт всем зарегистрированным на email в течение 24 часов после эфира. Смотри в удобное время.</div></details>
+      <details class="faq-item"><summary>Сколько идёт вебинар?</summary><div class="faq-body">~2 часа. Первый час — теория и метод. Второй — практические шаги и Q&A с Нелли лично.</div></details>
+      <details class="faq-item"><summary>Можно с телефона?</summary><div class="faq-body">Да. Zoom работает на iOS и Android. Ссылку пришлём за час до старта на email.</div></details>
+      <details class="faq-item"><summary>Подходит мужчинам?</summary><div class="faq-body">Да. Кортизол не различает пол. Особенно сильно для предпринимателей и руководителей.</div></details>
+      <details class="faq-item"><summary>А что если я уже пью успокоительные?</summary><div class="faq-body">Вебинар не отменяет назначения врача. Нелли расскажет, на что обратить внимание, чтобы со временем — вместе с твоим врачом — уйти от препаратов.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container">
+    <h2>Регистрируйся — пока <em>есть места</em></h2>
+    <p>27 мая в 19:00 МСК Нелли проведёт лучший разбор того, как остановить кортизол. Бесплатно. Это твой шанс.</p>
+    <form class="final-form" onsubmit="event.preventDefault();showThanks(this)">
+      <input type="text" name="name" placeholder="Имя" required>
+      <input type="tel" name="phone" placeholder="Телефон или WhatsApp" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <button type="submit" class="btn btn-honey btn-xl btn-wide">Зарегистрироваться бесплатно →</button>
+    </form>
+    <p class="small">27 мая · 19:00 МСК · Zoom · 100% бесплатно · запись остаётся</p>
+  </div>
+</section>
+
+<button class="sticky-cta" id="stickyCta" onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">
+  <span class="pulse" style="background:var(--honey-light)"></span>
+  На вебинар бесплатно
+</button>
+
+<div class="activity-feed" id="activity"></div>
+
+<footer>
+  <div class="container">
+    <div class="brand"><div class="brand-mark">Н</div><span>Нелли Петросян · СПРОСИ У ТЕЛА</span></div>
+    <p>© 2026 · Авторские материалы Нелли Петросян. Информационный характер. Не заменяет консультацию врача.</p>
+    <p><a href="https://www.instagram.com/nelly_petrosian/">Instagram</a> · <a href="https://t.me/+nelli_channel">Telegram</a> · <a href="/praktikum/">Платный практикум</a></p>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+}, {threshold: 0.12, rootMargin: '0px 0px -8% 0px'});
+document.querySelectorAll('.reveal, .reveal-stagger, .chain-track').forEach(el => io.observe(el));
+
+const audio = document.getElementById('aud');
+const wave = document.getElementById('waveform');
+if (audio && wave) {
+  audio.addEventListener('play', () => wave.classList.remove('paused'));
+  audio.addEventListener('pause', () => wave.classList.add('paused'));
+  audio.addEventListener('ended', () => wave.classList.add('paused'));
+}
+
+const sticky = document.getElementById('stickyCta');
+const regSection = document.getElementById('register');
+window.addEventListener('scroll', () => {
+  const scrolled = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrolled / docHeight;
+  const rect = regSection.getBoundingClientRect();
+  const visible = rect.top < window.innerHeight && rect.bottom > 0;
+  if (progress > 0.2 && !visible) sticky.classList.add('is-show');
+  else sticky.classList.remove('is-show');
+}, {passive: true});
+
+function showThanks(form) {
+  const data = Object.fromEntries(new FormData(form));
+  alert(`Спасибо, ${data.name || 'друг'}! ✨\n\nЗаявка принята. Ссылка на Zoom-эфир придёт на ${data.email || 'указанный email'} за час до старта.\n\nДо встречи 27 мая в 19:00 МСК!`);
+  form.reset();
+}
+
+/* COUNTDOWN to 27 May 2026 19:00 MSK (UTC+3) */
+const targetTs = Date.UTC(2026, 4, 27, 16, 0, 0); // 19:00 MSK = 16:00 UTC
+function pad(n){return n<10?'0'+n:n}
+function tickCd(){
+  const diff = targetTs - Date.now();
+  if (diff <= 0) {
+    document.getElementById('cd-d').textContent='00';
+    document.getElementById('cd-h').textContent='00';
+    document.getElementById('cd-m').textContent='00';
+    document.getElementById('cd-s').textContent='00';
+    return;
+  }
+  const d = Math.floor(diff/86400000);
+  const h = Math.floor(diff%86400000/3600000);
+  const m = Math.floor(diff%3600000/60000);
+  const s = Math.floor(diff%60000/1000);
+  document.getElementById('cd-d').textContent=pad(d);
+  document.getElementById('cd-h').textContent=pad(h);
+  document.getElementById('cd-m').textContent=pad(m);
+  document.getElementById('cd-s').textContent=pad(s);
+}
+tickCd(); setInterval(tickCd, 1000);
+
+/* SEATS BAR */
+setTimeout(() => {
+  const fill = document.getElementById('seatsFill');
+  if (fill) fill.style.width = '65%';
+}, 400);
+
+/* ANIMATED COUNTERS */
+const counters = document.querySelectorAll('[data-count]');
+const countIo = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    const target = parseInt(el.dataset.count, 10);
+    const dur = 1500;
+    const start = performance.now();
+    function step(now){
+      const t = Math.min((now-start)/dur, 1);
+      const eased = 1 - Math.pow(1-t, 3);
+      el.textContent = Math.round(target*eased).toLocaleString('ru-RU').replace(/,/g,' ');
+      if (t < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+    countIo.unobserve(el);
+  });
+}, {threshold: 0.4});
+counters.forEach(c => countIo.observe(c));
+
+/* ACTIVITY FEED — FOMO */
+const activities = [
+  {name:'Анна', city:'Москва', action:'записалась на вебинар'},
+  {name:'Михаил', city:'Санкт-Петербург', action:'зарегистрировался'},
+  {name:'Елена', city:'Краснодар', action:'забронировала место'},
+  {name:'Дарья', city:'Екатеринбург', action:'присоединилась'},
+  {name:'Игорь', city:'Новосибирск', action:'зарегистрировался'},
+  {name:'Мария', city:'Казань', action:'оставила заявку'},
+  {name:'Ольга', city:'Самара', action:'записалась'},
+  {name:'Алексей', city:'Минск', action:'забронировал место'},
+  {name:'Наталья', city:'Ростов-на-Дону', action:'зарегистрировалась'},
+  {name:'Светлана', city:'Тюмень', action:'присоединилась'},
+  {name:'Виктория', city:'Алматы', action:'записалась'},
+  {name:'Татьяна', city:'Сочи', action:'оставила заявку'}
+];
+const minsAgo = ['1 мин назад','2 мин назад','4 мин назад','7 мин назад','12 мин назад','17 мин назад'];
+const feed = document.getElementById('activity');
+let activityIdx = 0;
+function showActivity(){
+  const a = activities[activityIdx % activities.length];
+  const t = minsAgo[Math.floor(Math.random()*minsAgo.length)];
+  const initial = a.name.charAt(0);
+  const toast = document.createElement('div');
+  toast.className = 'activity-toast';
+  toast.innerHTML = `<div class="activity-avatar">${initial}</div><div class="activity-body"><b>${a.name}</b> ${a.action}<span>${a.city} · ${t}</span></div>`;
+  feed.innerHTML = '';
+  feed.appendChild(toast);
+  requestAnimationFrame(() => toast.classList.add('is-show'));
+  setTimeout(() => toast.classList.remove('is-show'), 6000);
+  activityIdx++;
+}
+setTimeout(showActivity, 3500);
+setInterval(showActivity, 11000);
+</script>
+</body>
+</html>
